@@ -86,3 +86,4 @@ Todo el pipeline es reproducible ejecutando en orden los scripts del Paso 6. Los
 
 ## ⚠️ Limitaciones
 Este sistema es una herramienta de **apoyo a la decisión**, no reemplaza el análisis de laboratorio certificado. Ver `docs/informe_tecnico.md`, sección 4.3 y 5, para el detalle completo de limitaciones y consideraciones éticas.
+# clasificador-potabilidad-agua
