@@ -1,8 +1,8 @@
 {
   "resultados_f1": {
-    "logistic_regression": 0.4708097928436911,
-    "random_forest": 0.45414847161572053,
-    "gradient_boosting": 0.5092936802973977
+    "logistic_regression": 0.46735395189003437,
+    "random_forest": 0.5032537960954447,
+    "gradient_boosting": 0.512621359223301
   },
   "modelo_seleccionado": "gradient_boosting"
 }
